@@ -1,5 +1,5 @@
-from models.Cable import Cable
-from models.Tablero import Tablero
+from models.cable import Cable
+from models.tablero import Tablero
 
 
 class Proyecto:
