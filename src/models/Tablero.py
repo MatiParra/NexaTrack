@@ -1,4 +1,4 @@
-from models import Cable
+from models.cable import Cable
 
 
 class Tablero:
