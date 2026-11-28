@@ -1,4 +1,3 @@
-
 from models.Cable import Cable
 from models.Tablero import Tablero
 
